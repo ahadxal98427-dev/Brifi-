@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BRIFI — a modern fashion and lifestyle journal.">
+<title>BRIFI — The Style Journal</title>
+<style>
+:root{--black:#080808;--white:#f5f5f2;--gray:#a5a5a1;--line:#30302e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,90%);margin:auto}
+header{border-bottom:1px solid var(--line)}nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:27px;font-weight:800;letter-spacing:9px}.links{display:flex;gap:30px}.links a{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d0d0cc}
+.hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:70px 0}
+.kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gray)}
+h1{font-family:Georgia,serif;font-size:clamp(65px,9vw,120px);font-weight:400;line-height:.87;letter-spacing:-5px;margin:26px 0}
+h1 span{font-style:italic;color:#aaa}.lead{max-width:420px;color:#b9b9b4;line-height:1.9;font-size:14px}
+.btn{display:inline-block;border:1px solid #eee;padding:15px 23px;margin-top:22px;font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.2s}.btn:hover{background:var(--white);color:var(--black)}
+.hero-image{height:490px;position:relative;overflow:hidden;background:linear-gradient(135deg,#383838,#111)}
+.hero-image:before{content:"";position:absolute;inset:9% 20% 0;background:linear-gradient(110deg,#e2e2df 0 32%,#777 33% 55%,#171717 56%);clip-path:polygon(28% 0,70% 0,100% 100%,0 100%)}
+.hero-image:after{content:"BRIFI — ISSUE 001";position:absolute;bottom:22px;left:22px;font-size:9px;letter-spacing:3px}
+.section{padding:82px 0;border-top:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}
+h2{font:400 clamp(40px,6vw,66px)/1 Georgia,serif;margin:12px 0 0;letter-spacing:-2px}
+.index{font-size:10px;letter-spacing:2px;color:var(--gray)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:#141414}.photo{height:310px;display:flex;align-items:end;padding:18px;background:#222;position:relative;overflow:hidden}
+.photo:before{content:"";position:absolute;inset:0;opacity:.9}
+.p1:before{background:linear-gradient(145deg,#777,#171717 65%),repeating-linear-gradient(90deg,transparent 0 30px,#555 31px 32px)}
+.p2:before{background:linear-gradient(135deg,#aaa,#383838 52%,#101010)}
+.p3:before{background:linear-gradient(160deg,#555,#111 70%)}
+.photo span{position:relative;font-size:9px;letter-spacing:3px}
+.tilebody{padding:20px}.tile h3{font:400 29px Georgia,serif;margin:0 0 9px}.tile p{font-size:12px;line-height:1.8;color:#aaa;margin:0}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:center}
+.statement{min-height:300px;border:1px solid #444;display:flex;align-items:center;justify-content:center;text-align:center;font:italic 46px/1.1 Georgia,serif}
+.about p{color:#b6b6b1;font-size:14px;line-height:2}
+.contact{text-align:center;background:var(--white);color:var(--black);padding:75px 20px}.contact .kicker{color:#555}.contact h2{margin:18px 0}.contact p{font-size:13px;color:#555;line-height:1.8}.contact .btn{border-color:#111;background:#111;color:white}
+footer{padding:26px 0;display:flex;justify-content:space-between;gap:15px;color:#888;font-size:9px;letter-spacing:2px}
+@media(max-width:720px){.links{gap:14px}.links a{font-size:8px}.logo{font-size:22px;letter-spacing:6px}.hero{grid-template-columns:1fr;padding:55px 0}.hero-image{height:360px}.grid{grid-template-columns:1fr}.photo{height:270px}.about{grid-template-columns:1fr}.statement{min-height:210px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="logo" href="#">BRIFI</a><div class="links"><a href="#journal">Journal</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<section class="hero wrap">
+<div><div class="kicker">Independent fashion & lifestyle journal</div><h1>THE ART<br>OF <span>STYLE.</span></h1><p class="lead">A point of view on personal style, everyday culture and the details that make a look unforgettable. This is BRIFI.</p><a class="btn" href="#journal">Explore the journal&nbsp; ↗</a></div>
+<div class="hero-image" role="img" aria-label="Abstract black and white fashion editorial artwork"></div>
+</section>
+<section class="section" id="journal"><div class="wrap"><div class="section-top"><div><div class="kicker">Curated for your feed</div><h2>The latest edit.</h2></div><div class="index">VOL. 01 / 2026</div></div>
+<div class="grid">
+<article class="tile"><div class="photo p1"><span>01 — PERSONAL STYLE</span></div><div class="tilebody"><h3>Everyday Uniform</h3><p>Simple outfit formulas, clean silhouettes and ideas for making basics feel personal.</p></div></article>
+<article class="tile"><div class="photo p2"><span>02 — CULTURE & LIVING</span></div><div class="tilebody"><h3>Life in Details</h3><p>Creative routines, places, objects and little inspirations worth noticing.</p></div></article>
+<article class="tile"><div class="photo p3"><span>03 — THE STYLE FILE</span></div><div class="tilebody"><h3>Trend Perspective</h3><p>A thoughtful take on what is new, what lasts and how to make it your own.</p></div></article>
+</div></div></section>
+<section class="section" id="about"><div class="wrap about"><div class="statement">Less, but<br>with intention.</div><div><div class="kicker">The story behind BRIFI</div><h2>Wear your<br>point of view.</h2><p>BRIFI is an independent fashion and lifestyle journal built around self-expression. We believe great style is personal: it is found in the pieces you choose, the ideas you collect and the confidence to make them your own.</p><p>New stories and edits are coming soon.</p></div></div></section>
+<section class="contact" id="contact"><div class="kicker">Collaborations & enquiries</div><h2>Let's create something.</h2><p>For features, creative projects and brand collaborations, connect with BRIFI.</p><a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><p>Update this button with your official BRIFI profile before publishing.</p></section>
+</main>
+<footer class="wrap"><span>© 2026 BRIFI. ALL RIGHTS RESERVED.</span><span>FASHION / CULTURE / LIFESTYLE</span></footer>
+</body></html>
